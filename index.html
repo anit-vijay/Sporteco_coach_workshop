@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sporteco Coach Development Workshop | First Aid Training</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-600 selection:text-white">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:gap-6">
+      <!-- Logo (left) -->
+      <a href="#" class="flex items-center gap-3 min-w-0" aria-label="Sporteco home">
+        <img src="logo.png" alt="Sporteco" width="640" height="95" class="h-5 sm:h-6 w-auto shrink-0" />
+        <!-- Tagline only where there is room (tablet); desktop uses the centred nav instead -->
+        <span class="hidden sm:block lg:hidden h-4 w-px bg-slate-300"></span>
+        <span class="hidden sm:block lg:hidden text-xs font-medium text-slate-500 leading-none whitespace-nowrap">Coach Development Workshop</span>
+      </a>
+
+      <!-- Nav (truly centred on desktop) -->
+      <nav class="hidden lg:flex items-center justify-center gap-7 text-sm font-medium text-slate-600 whitespace-nowrap">
+        <a href="#why-it-matters" class="hover:text-brand-navy transition">Why First Aid</a>
+        <a href="#about-workshop" class="hover:text-brand-navy transition">Workshop Details</a>
+        <a href="#curriculum" class="hover:text-brand-navy transition">What You'll Learn</a>
+        <a href="#eligibility" class="hover:text-brand-navy transition">Who Can Apply</a>
+        <a href="#partners" class="hover:text-brand-navy transition">Partners</a>
+      </nav>
+
+      <!-- CTA (right) -->
+      <div class="flex justify-end shrink-0">
+        <a href="https://forms.gle/RHab6gaUjHaQbbHAA" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 h-10 inline-flex items-center rounded-lg shadow-sm transition whitespace-nowrap">
+          <span class="sm:hidden">Apply</span><span class="hidden sm:inline">Apply for the Workshop</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section class="hero-pattern text-white py-16 sm:py-24 relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 bg-white/10 border border-white/15 rounded-full px-3.5 py-1.5 text-xs sm:text-sm font-medium text-emerald-300">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Fully Sponsored – No Cost to Selected Participants
+          </div>
+
+          <h1 class="text-balance font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.12] tracking-tight">
+            You build athletes. <span class="text-emerald-400">Know how to protect them.</span>
+          </h1>
+
+          <p class="text-lg sm:text-xl text-slate-200 leading-relaxed max-w-2xl">
+            A First Aid Training Workshop for <strong class="text-white font-semibold">30 selected coaches</strong>, introduced by <strong class="text-white font-semibold">Sporteco</strong> in association with the <strong class="text-white font-semibold">Indian Red Cross Society, Karnataka State Branch</strong>.
+          </p>
+
+          <p class="text-base text-slate-300 leading-relaxed max-w-2xl">
+            Gain practical knowledge to recognise emergencies, respond confidently and create safer sporting environments. Open to coaches, PE teachers and sports educators across all sports.
+          </p>
+
+          <div class="pt-2 flex flex-col sm:flex-row sm:items-center gap-4">
+            <a href="https://forms.gle/RHab6gaUjHaQbbHAA" target="_blank" rel="noopener noreferrer" class="bg-emerald-500 hover:bg-emerald-400 text-brand-navy font-bold text-base px-7 py-4 rounded-xl shadow-lg shadow-emerald-950/40 transition flex items-center justify-center gap-2">
+              Apply for the Workshop
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+            </a>
+            <a href="#about-workshop" class="text-sm font-semibold text-slate-300 hover:text-white px-4 py-3 text-center transition">
+              Explore Workshop Format &rarr;
+            </a>
+          </div>
+
+          <div class="pt-4 border-t border-white/15 text-xs sm:text-sm text-slate-300 flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span class="font-semibold text-white">Sponsored by Sporteco</span>
+            <span class="text-slate-500">|</span>
+            <span>Delivered by <strong class="text-white font-medium">Indian Red Cross Society, Karnataka State Branch</strong></span>
+          </div>
+        </div>
+
+        <!-- Credential & Quick Facts Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl border border-slate-100 space-y-6">
+            <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-red-600 bg-red-50 px-2.5 py-1 rounded-md">Official Credential</span>
+                <h2 class="font-display font-bold text-xl text-brand-navy mt-2.5">Nationally Accredited First Aid Training Certificate</h2>
+                <p class="text-sm text-slate-600 mt-1">Valid for <strong class="text-slate-900">3 years</strong> upon meeting attendance &amp; assessment criteria.</p>
+              </div>
+              <div class="w-12 h-12 rounded-xl bg-red-50 text-red-600 flex items-center justify-center shrink-0">
+                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7V3z"/></svg>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4 text-sm">
+              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
+                <span class="text-xs text-slate-500 block">Cohort Size</span>
+                <span class="font-display font-bold text-lg text-brand-navy">30 Coaches</span>
+              </div>
+              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
+                <span class="text-xs text-slate-500 block">Program Fee</span>
+                <span class="font-display font-bold text-lg text-emerald-700">100% Sponsored</span>
+              </div>
+              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
+                <span class="text-xs text-slate-500 block">Duration</span>
+                <span class="font-display font-bold text-lg text-brand-navy">3 Days (18 Hrs)</span>
+              </div>
+              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
+                <span class="text-xs text-slate-500 block">Location</span>
+                <span class="font-display font-bold text-lg text-brand-navy">Bengaluru</span>
+              </div>
+            </div>
+
+            <div class="bg-emerald-50/80 border border-emerald-200 rounded-xl p-4 flex items-center gap-3">
+              <svg class="w-5 h-5 text-emerald-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+              <p class="text-xs sm:text-sm text-emerald-950 font-medium">Open to coaches, PE teachers &amp; sports educators across all sporting disciplines.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Why First Aid Training Matters -->
+  <section id="why-it-matters" class="py-16 sm:py-20 bg-white border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center space-y-4 mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-red-600">On-Field Readiness</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy">Why First Aid Training Matters</h2>
+        <p class="text-lg text-slate-600 leading-relaxed">
+          In sport, moments matter. An injury or medical emergency can happen during training, practice or competition. Coaches are often among the first people present when an athlete needs help.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200/70">
+          <div class="w-11 h-11 rounded-xl bg-red-100 text-red-600 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-brand-navy mb-2">Immediate Recognition</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Spot warning signs of injuries and medical emergencies early during high-intensity training sessions, practice drills, or competitive matches.
+          </p>
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200/70">
+          <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-brand-navy mb-2">Decisive First Response</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Knowing how to respond appropriately and provide immediate first aid makes a meaningful difference while professional medical assistance is arranged.
+          </p>
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200/70">
+          <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-brand-navy mb-2">Safer Sporting Environments</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Strengthen your preparedness as a coach and build trust with athletes, parents, and academies through certified safety standards.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. About the Workshop -->
+  <section id="about-workshop" class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
+        <div class="max-w-2xl space-y-3">
+          <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Program Structure</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy">About the Workshop</h2>
+          <p class="text-slate-600 text-base sm:text-lg">
+            A structured, in-person First Aid Training Workshop delivered by the <strong class="text-slate-900">Indian Red Cross Society, Karnataka State Branch</strong>.
+          </p>
+        </div>
+        <div class="inline-flex items-center gap-2 bg-white border border-slate-200 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 shadow-xs">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+          In-Person Instructor-Led Training
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
+          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Duration</div>
+          <div class="font-display font-extrabold text-2xl text-brand-navy">3 Days</div>
+          <div class="text-sm text-slate-600 mt-1">6 hours per day &bull; <strong class="text-slate-800">18 hours total</strong></div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
+          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Selected Participants</div>
+          <div class="font-display font-extrabold text-2xl text-brand-navy">30 Coaches</div>
+          <div class="text-sm text-slate-600 mt-1">Curated cohort across sports</div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
+          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Format &amp; Date</div>
+          <div class="font-display font-extrabold text-2xl text-brand-navy">In-Person</div>
+          <div class="text-sm text-slate-600 mt-1">Date: <strong class="text-slate-800">To be announced</strong></div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
+          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Location</div>
+          <div class="font-display font-extrabold text-2xl text-brand-navy">Bengaluru</div>
+          <div class="text-sm text-slate-600 mt-1">Venue to be confirmed</div>
+        </div>
+      </div>
+
+      <p class="mt-6 text-xs sm:text-sm text-slate-500 italic">
+        *Certification is subject to the training provider’s attendance and assessment requirements.
+      </p>
+    </div>
+  </section>
+
+  <!-- 4. What You Will Learn -->
+  <section id="curriculum" class="py-16 sm:py-20 bg-white border-y border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl space-y-3 mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Curriculum Overview</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy">What You Will Learn</h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          The workshop will cover key first aid principles and practical response knowledge relevant to emergency situations. Indicative areas include:
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 flex gap-4">
+          <span class="w-8 h-8 rounded-lg bg-brand-navy text-white font-display font-bold text-sm flex items-center justify-center shrink-0">01</span>
+          <div>
+            <h3 class="font-display font-bold text-base text-brand-navy">Principles of First Aid &amp; Emergency Response</h3>
+            <p class="text-sm text-slate-600 mt-1.5">Core protocols for scene assessment, casualty safety, and structured emergency action.</p>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 flex gap-4">
+          <span class="w-8 h-8 rounded-lg bg-brand-navy text-white font-display font-bold text-sm flex items-center justify-center shrink-0">02</span>
+          <div>
+            <h3 class="font-display font-bold text-base text-brand-navy">Structure &amp; Functions of the Human Body</h3>
+            <p class="text-sm text-slate-600 mt-1.5">Basic anatomical and physiological understanding essential for assessing sports-related trauma.</p>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 flex gap-4">
+          <span class="w-8 h-8 rounded-lg bg-brand-navy text-white font-display font-bold text-sm flex items-center justify-center shrink-0">03</span>
+          <div>
+            <h3 class="font-display font-bold text-base text-brand-navy">Recognising Common Injuries &amp; Warning Signs</h3>
+            <p class="text-sm text-slate-600 mt-1.5">Identifying acute sporting injuries and red-flag symptoms that require urgent attention.</p>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 flex gap-4">
+          <span class="w-8 h-8 rounded-lg bg-brand-navy text-white font-display font-bold text-sm flex items-center justify-center shrink-0">04</span>
+          <div>
+            <h3 class="font-display font-bold text-base text-brand-navy">Fractures: Causes, Types, Signs &amp; Symptoms</h3>
+            <p class="text-sm text-slate-600 mt-1.5">Differentiating fracture classifications and recognising clinical indicators on the field.</p>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 flex gap-4">
+          <span class="w-8 h-8 rounded-lg bg-brand-navy text-white font-display font-bold text-sm flex items-center justify-center shrink-0">05</span>
+          <div>
+            <h3 class="font-display font-bold text-base text-brand-navy">General Principles for Suspected Fractures</h3>
+            <p class="text-sm text-slate-600 mt-1.5">Safe immobilisation, stabilisation techniques, and preventing secondary injury.</p>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 flex gap-4">
+          <span class="w-8 h-8 rounded-lg bg-brand-navy text-white font-display font-bold text-sm flex items-center justify-center shrink-0">06</span>
+          <div>
+            <h3 class="font-display font-bold text-base text-brand-navy">Appropriate First Response &amp; Medical Handover</h3>
+            <p class="text-sm text-slate-600 mt-1.5">Managing the athlete effectively while arranging and coordinating further medical assistance.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-slate-100/80 border border-slate-200 rounded-xl px-5 py-3.5 text-xs sm:text-sm text-slate-600">
+        Note: The final topics and practical components will be as confirmed by the <strong class="text-slate-800">Indian Red Cross Society, Karnataka State Branch</strong>.
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Who Can Apply -->
+  <section id="eligibility" class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-5 space-y-4">
+          <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Eligibility</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy">Who Can Apply</h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            The workshop is open to individuals involved in coaching, physical education and sports instruction across all sports.
+          </p>
+          <p class="text-slate-600 text-base leading-relaxed">
+            We welcome applicants from different sports and coaching disciplines who are committed to athlete development and safety.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 shadow-xs space-y-3.5">
+            <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
+              </div>
+              <span class="font-semibold text-slate-800">Academy coaches</span>
+            </div>
+
+            <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
+              </div>
+              <span class="font-semibold text-slate-800">Independent and freelance coaches</span>
+            </div>
+
+            <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
+              </div>
+              <span class="font-semibold text-slate-800">School and college coaches</span>
+            </div>
+
+            <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
+              </div>
+              <span class="font-semibold text-slate-800">Physical Education (PE) teachers</span>
+            </div>
+
+            <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
+              </div>
+              <span class="font-semibold text-slate-800">Sports instructors and trainers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. About the Partners -->
+  <section id="partners" class="py-16 sm:py-20 bg-white border-t border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl space-y-3 mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Collaboration</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy">About the Partners</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8">
+        <!-- Sporteco -->
+        <div class="rounded-2xl border border-slate-200 p-7 sm:p-8 flex flex-col justify-between bg-slate-50/60">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-brand-navy text-white font-display font-extrabold flex items-center justify-center">S</div>
+                <div>
+                  <h3 class="font-display font-bold text-xl text-brand-navy">Sporteco</h3>
+                  <span class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Sponsor</span>
+                </div>
+              </div>
+            </div>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Sporteco is a sports technology company building one unified platform to connect everyone in sport — players, parents, coaches, academies, clubs, arenas, sponsors and federations. Through technology, digital tools and connected services, Sporteco aims to strengthen the sports ecosystem and create better opportunities for everyone involved in sport.
+            </p>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              At Sporteco, we believe that developing sport means investing in the people who make it possible. Coaches play a vital role in shaping athletes, building confidence and creating safe sporting environments. We are committed to supporting coaches through opportunities for professional development, recognition and growth — because when coaches grow, sport grows.
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-200">
+            <a href="https://www.sporteco.in" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-navy hover:text-emerald-700 transition">
+              Learn more at www.sporteco.in
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Indian Red Cross Society -->
+        <div class="rounded-2xl border border-slate-200 p-7 sm:p-8 flex flex-col justify-between bg-slate-50/60">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-red-600 text-white flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7V3z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-xl text-brand-navy">Indian Red Cross Society, Karnataka State Branch</h3>
+                  <span class="text-xs font-semibold uppercase tracking-wider text-red-600">Training Provider</span>
+                </div>
+              </div>
+            </div>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              The Indian Red Cross Society is India's recognised National Society and a member of the International Red Cross and Red Crescent Movement. Established in Karnataka in 1921, the State Branch has a long-standing legacy of humanitarian service, working to alleviate human suffering and support communities through health initiatives, disaster response, blood donation, emergency relief and community welfare.
+            </p>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Guided by the fundamental principles of the Red Cross Movement, the Karnataka State Branch is committed to protecting lives, promoting health and building safer, more resilient communities. Through its First Aid Training programmes, it equips individuals with essential knowledge and practical skills to respond to emergencies. In this workshop, it brings this expertise to sports coaches, helping them become better prepared to protect the health and safety of the athletes they train.
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-200">
+            <a href="https://www.redcrosskarnataka.org" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-navy hover:text-red-600 transition">
+              Learn more at www.redcrosskarnataka.org
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Apply Now -->
+  <section id="apply" class="hero-pattern text-white py-16 sm:py-24">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto space-y-4 mb-12">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest text-emerald-400 bg-white/10 px-3 py-1 rounded-full">Limited to 30 Coaches</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl">Apply Now</h2>
+        <p class="text-slate-300 text-base sm:text-lg">
+          A total of 30 coaches will be selected for this fully sponsored workshop.
+        </p>
+      </div>
+
+      <!-- 4-Step Application Process -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12">
+        <div class="bg-white/10 backdrop-blur border border-white/15 rounded-2xl p-5">
+          <span class="text-xs font-bold text-emerald-400">STEP 1</span>
+          <h3 class="font-display font-bold text-base mt-1">Open Registration</h3>
+          <p class="text-sm text-slate-300 mt-1.5">Complete the online application form using the registration link.</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur border border-white/15 rounded-2xl p-5">
+          <span class="text-xs font-bold text-emerald-400">STEP 2</span>
+          <h3 class="font-display font-bold text-base mt-1">Share Background</h3>
+          <p class="text-sm text-slate-300 mt-1.5">Submit your details and coaching background.</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur border border-white/15 rounded-2xl p-5">
+          <span class="text-xs font-bold text-emerald-400">STEP 3</span>
+          <h3 class="font-display font-bold text-base mt-1">Cohort Selection</h3>
+          <p class="text-sm text-slate-300 mt-1.5">Sporteco will review the applications and select 30 coaches.</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur border border-white/15 rounded-2xl p-5">
+          <span class="text-xs font-bold text-emerald-400">STEP 4</span>
+          <h3 class="font-display font-bold text-base mt-1">Confirmation</h3>
+          <p class="text-sm text-slate-300 mt-1.5">Selected applicants will receive confirmation and workshop details.</p>
+        </div>
+      </div>
+
+      <div class="text-center space-y-6">
+        <a href="https://forms.gle/RHab6gaUjHaQbbHAA" target="_blank" rel="noopener noreferrer" class="bg-emerald-500 hover:bg-emerald-400 text-brand-navy font-bold text-base sm:text-lg px-9 py-4 rounded-xl shadow-xl transition inline-flex items-center gap-2.5">
+          Apply for the Workshop
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+        </a>
+        <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
+          You invest in your athletes every day. Take a step towards strengthening your own skills and preparedness.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-8 text-xs sm:text-sm border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <strong class="text-white">Sporteco</strong> Coach Development Workshop &bull; In association with Indian Red Cross Society, Karnataka State Branch
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="https://www.sporteco.in" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">sporteco.in</a>
+        <a href="https://www.redcrosskarnataka.org" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">redcrosskarnataka.org</a>
+      </div>
+    </div>
+  </footer>
+
+  </body>
+</html>
