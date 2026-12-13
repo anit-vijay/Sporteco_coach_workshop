@@ -25,19 +25,32 @@
       <!-- Nav (truly centred on desktop) -->
       <nav class="hidden lg:flex items-center justify-center gap-7 text-sm font-medium text-slate-600 whitespace-nowrap">
         <a href="#why-it-matters" class="hover:text-brand-navy transition">Why First Aid</a>
-        <a href="#about-workshop" class="hover:text-brand-navy transition">Workshop Details</a>
         <a href="#curriculum" class="hover:text-brand-navy transition">What You'll Learn</a>
         <a href="#eligibility" class="hover:text-brand-navy transition">Who Can Apply</a>
-        <a href="#partners" class="hover:text-brand-navy transition">Partners</a>
+        <a href="#partners" class="hover:text-brand-navy transition">Organisers</a>
       </nav>
 
-      <!-- CTA (right) -->
-      <div class="flex justify-end shrink-0">
+      <!-- CTA + mobile menu button (right) -->
+      <div class="flex justify-end items-center gap-2 shrink-0">
         <a href="https://forms.gle/RHab6gaUjHaQbbHAA" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 h-10 inline-flex items-center rounded-lg shadow-sm transition whitespace-nowrap">
           <span class="sm:hidden">Apply</span><span class="hidden sm:inline">Apply for the Workshop</span>
         </a>
+        <button id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" class="lg:hidden w-10 h-10 inline-flex items-center justify-center rounded-lg border border-slate-200 text-brand-navy hover:bg-slate-50 transition">
+          <svg id="iconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5"/></svg>
+          <svg id="iconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
+        </button>
       </div>
     </div>
+
+    <!-- Mobile dropdown menu -->
+    <nav id="mobileMenu" class="hidden lg:hidden absolute top-full inset-x-0 bg-white border-b border-slate-200 shadow-lg">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex flex-col text-base font-semibold text-brand-navy">
+        <a href="#why-it-matters" class="menu-link py-3.5 border-b border-slate-100">Why First Aid</a>
+        <a href="#curriculum" class="menu-link py-3.5 border-b border-slate-100">What You'll Learn</a>
+        <a href="#eligibility" class="menu-link py-3.5 border-b border-slate-100">Who Can Apply</a>
+        <a href="#partners" class="menu-link py-3.5">About the Organisers</a>
+      </div>
+    </nav>
   </header>
 
   <!-- 1. Hero Section -->
@@ -55,7 +68,7 @@
           </h1>
 
           <p class="text-lg sm:text-xl text-slate-200 leading-relaxed max-w-2xl">
-            A First Aid Training Workshop for <strong class="text-white font-semibold">30 selected coaches</strong>, introduced by <strong class="text-white font-semibold">Sporteco</strong> in association with the <strong class="text-white font-semibold">Indian Red Cross Society, Karnataka State Branch</strong>.
+            A First Aid Training Workshop for <strong class="text-white font-semibold">30 selected coaches</strong> in Bengaluru this <strong class="text-white font-semibold">mid February 2027</strong>, introduced by <strong class="text-white font-semibold">Sporteco</strong> in association with the <strong class="text-white font-semibold">Indian Red Cross Society, Karnataka State Branch</strong>.
           </p>
 
           <p class="text-base text-slate-300 leading-relaxed max-w-2xl">
@@ -66,9 +79,6 @@
             <a href="https://forms.gle/RHab6gaUjHaQbbHAA" target="_blank" rel="noopener noreferrer" class="bg-emerald-500 hover:bg-emerald-400 text-brand-navy font-bold text-base px-7 py-4 rounded-xl shadow-lg shadow-emerald-950/40 transition flex items-center justify-center gap-2">
               Apply for the Workshop
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
-            </a>
-            <a href="#about-workshop" class="text-sm font-semibold text-slate-300 hover:text-white px-4 py-3 text-center transition">
-              Explore Workshop Format &rarr;
             </a>
           </div>
 
@@ -81,40 +91,51 @@
 
         <!-- Credential & Quick Facts Card -->
         <div class="lg:col-span-5">
-          <div class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl border border-slate-100 space-y-6">
-            <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
-              <div>
+          <div class="bg-white text-slate-800 rounded-2xl shadow-2xl border border-slate-100 overflow-hidden">
+            <!-- Sponsored banner -->
+            <div class="bg-emerald-600 text-white px-6 sm:px-8 py-4 flex items-center gap-3">
+              <svg class="w-6 h-6 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+              <div class="leading-tight">
+                <div class="font-display font-extrabold text-lg">Fully Sponsored by Sporteco</div>
+                <div class="text-sm text-emerald-50">Program fee fully covered for selected coaches</div>
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-8 space-y-6">
+              <div class="border-b border-slate-100 pb-5">
                 <span class="text-xs font-bold uppercase tracking-wider text-red-600 bg-red-50 px-2.5 py-1 rounded-md">Official Credential</span>
                 <h2 class="font-display font-bold text-xl text-brand-navy mt-2.5">Nationally Accredited First Aid Training Certificate</h2>
                 <p class="text-sm text-slate-600 mt-1">Valid for <strong class="text-slate-900">3 years</strong> upon meeting attendance &amp; assessment criteria.</p>
               </div>
-              <div class="w-12 h-12 rounded-xl bg-red-50 text-red-600 flex items-center justify-center shrink-0">
-                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7V3z"/></svg>
-              </div>
-            </div>
 
-            <div class="grid grid-cols-2 gap-4 text-sm">
-              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
-                <span class="text-xs text-slate-500 block">Cohort Size</span>
-                <span class="font-display font-bold text-lg text-brand-navy">30 Coaches</span>
+              <div class="grid grid-cols-2 gap-3 text-sm">
+                <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
+                  <span class="text-xs text-slate-500 block">When</span>
+                  <span class="font-display font-bold text-lg text-brand-navy leading-snug">Mid Feb 2027</span>
+                </div>
+                <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
+                  <span class="text-xs text-slate-500 block">Where</span>
+                  <span class="font-display font-bold text-lg text-brand-navy leading-snug">Bengaluru</span>
+                </div>
+                <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
+                  <span class="text-xs text-slate-500 block">Cohort Size</span>
+                  <span class="font-display font-bold text-lg text-brand-navy leading-snug">30 Coaches</span>
+                </div>
+                <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
+                  <span class="text-xs text-slate-500 block">Format</span>
+                  <span class="font-display font-bold text-lg text-brand-navy leading-snug">In-person</span>
+                </div>
+                <div class="col-span-2 bg-slate-50 p-3.5 rounded-xl border border-slate-100">
+                  <span class="text-xs text-slate-500 block">Duration</span>
+                  <span class="font-display font-bold text-lg text-brand-navy leading-snug">3 days &bull; 6 hours each day</span>
+                  <span class="text-xs text-slate-500 block mt-0.5">18 hours of instructor-led training, delivered offline</span>
+                </div>
               </div>
-              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
-                <span class="text-xs text-slate-500 block">Program Fee</span>
-                <span class="font-display font-bold text-lg text-emerald-700">100% Sponsored</span>
-              </div>
-              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
-                <span class="text-xs text-slate-500 block">Duration</span>
-                <span class="font-display font-bold text-lg text-brand-navy">3 Days (18 Hrs)</span>
-              </div>
-              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
-                <span class="text-xs text-slate-500 block">Location</span>
-                <span class="font-display font-bold text-lg text-brand-navy">Bengaluru</span>
-              </div>
-            </div>
 
-            <div class="bg-emerald-50/80 border border-emerald-200 rounded-xl p-4 flex items-center gap-3">
-              <svg class="w-5 h-5 text-emerald-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
-              <p class="text-xs sm:text-sm text-emerald-950 font-medium">Open to coaches, PE teachers &amp; sports educators across all sporting disciplines.</p>
+              <div class="bg-emerald-50/80 border border-emerald-200 rounded-xl p-4 flex items-center gap-3">
+                <svg class="w-5 h-5 text-emerald-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+                <p class="text-xs sm:text-sm text-emerald-950 font-medium">Open to coaches, PE teachers &amp; sports educators across all sporting disciplines.</p>
+              </div>
             </div>
           </div>
         </div>
@@ -167,57 +188,8 @@
     </div>
   </section>
 
-  <!-- 3. About the Workshop -->
-  <section id="about-workshop" class="py-16 sm:py-20 bg-slate-50">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
-        <div class="max-w-2xl space-y-3">
-          <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Program Structure</span>
-          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy">About the Workshop</h2>
-          <p class="text-slate-600 text-base sm:text-lg">
-            A structured, in-person First Aid Training Workshop delivered by the <strong class="text-slate-900">Indian Red Cross Society, Karnataka State Branch</strong>.
-          </p>
-        </div>
-        <div class="inline-flex items-center gap-2 bg-white border border-slate-200 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 shadow-xs">
-          <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
-          In-Person Instructor-Led Training
-        </div>
-      </div>
-
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
-          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Duration</div>
-          <div class="font-display font-extrabold text-2xl text-brand-navy">3 Days</div>
-          <div class="text-sm text-slate-600 mt-1">6 hours per day &bull; <strong class="text-slate-800">18 hours total</strong></div>
-        </div>
-
-        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
-          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Selected Participants</div>
-          <div class="font-display font-extrabold text-2xl text-brand-navy">30 Coaches</div>
-          <div class="text-sm text-slate-600 mt-1">Curated cohort across sports</div>
-        </div>
-
-        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
-          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Format &amp; Date</div>
-          <div class="font-display font-extrabold text-2xl text-brand-navy">In-Person</div>
-          <div class="text-sm text-slate-600 mt-1">Date: <strong class="text-slate-800">To be announced</strong></div>
-        </div>
-
-        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
-          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Location</div>
-          <div class="font-display font-extrabold text-2xl text-brand-navy">Bengaluru</div>
-          <div class="text-sm text-slate-600 mt-1">Venue to be confirmed</div>
-        </div>
-      </div>
-
-      <p class="mt-6 text-xs sm:text-sm text-slate-500 italic">
-        *Certification is subject to the training provider’s attendance and assessment requirements.
-      </p>
-    </div>
-  </section>
-
   <!-- 4. What You Will Learn -->
-  <section id="curriculum" class="py-16 sm:py-20 bg-white border-y border-slate-200/80">
+  <section id="curriculum" class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200/80">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl space-y-3 mb-12">
         <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Curriculum Overview</span>
@@ -228,7 +200,7 @@
       </div>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 flex gap-4">
+        <div class="p-6 rounded-2xl bg-white border border-slate-200/80 flex gap-4">
           <span class="w-8 h-8 rounded-lg bg-brand-navy text-white font-display font-bold text-sm flex items-center justify-center shrink-0">01</span>
           <div>
             <h3 class="font-display font-bold text-base text-brand-navy">Principles of First Aid &amp; Emergency Response</h3>
@@ -236,7 +208,7 @@
           </div>
         </div>
 
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 flex gap-4">
+        <div class="p-6 rounded-2xl bg-white border border-slate-200/80 flex gap-4">
           <span class="w-8 h-8 rounded-lg bg-brand-navy text-white font-display font-bold text-sm flex items-center justify-center shrink-0">02</span>
           <div>
             <h3 class="font-display font-bold text-base text-brand-navy">Structure &amp; Functions of the Human Body</h3>
@@ -244,7 +216,7 @@
           </div>
         </div>
 
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 flex gap-4">
+        <div class="p-6 rounded-2xl bg-white border border-slate-200/80 flex gap-4">
           <span class="w-8 h-8 rounded-lg bg-brand-navy text-white font-display font-bold text-sm flex items-center justify-center shrink-0">03</span>
           <div>
             <h3 class="font-display font-bold text-base text-brand-navy">Recognising Common Injuries &amp; Warning Signs</h3>
@@ -252,7 +224,7 @@
           </div>
         </div>
 
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 flex gap-4">
+        <div class="p-6 rounded-2xl bg-white border border-slate-200/80 flex gap-4">
           <span class="w-8 h-8 rounded-lg bg-brand-navy text-white font-display font-bold text-sm flex items-center justify-center shrink-0">04</span>
           <div>
             <h3 class="font-display font-bold text-base text-brand-navy">Fractures: Causes, Types, Signs &amp; Symptoms</h3>
@@ -260,7 +232,7 @@
           </div>
         </div>
 
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 flex gap-4">
+        <div class="p-6 rounded-2xl bg-white border border-slate-200/80 flex gap-4">
           <span class="w-8 h-8 rounded-lg bg-brand-navy text-white font-display font-bold text-sm flex items-center justify-center shrink-0">05</span>
           <div>
             <h3 class="font-display font-bold text-base text-brand-navy">General Principles for Suspected Fractures</h3>
@@ -268,7 +240,7 @@
           </div>
         </div>
 
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 flex gap-4">
+        <div class="p-6 rounded-2xl bg-white border border-slate-200/80 flex gap-4">
           <span class="w-8 h-8 rounded-lg bg-brand-navy text-white font-display font-bold text-sm flex items-center justify-center shrink-0">06</span>
           <div>
             <h3 class="font-display font-bold text-base text-brand-navy">Appropriate First Response &amp; Medical Handover</h3>
@@ -277,61 +249,57 @@
         </div>
       </div>
 
-      <div class="mt-8 bg-slate-100/80 border border-slate-200 rounded-xl px-5 py-3.5 text-xs sm:text-sm text-slate-600">
+      <div class="mt-8 bg-white border border-slate-200 rounded-xl px-5 py-3.5 text-xs sm:text-sm text-slate-600">
         Note: The final topics and practical components will be as confirmed by the <strong class="text-slate-800">Indian Red Cross Society, Karnataka State Branch</strong>.
       </div>
     </div>
   </section>
 
   <!-- 5. Who Can Apply -->
-  <section id="eligibility" class="py-16 sm:py-20 bg-slate-50">
+  <section id="eligibility" class="py-12 sm:py-20 bg-white">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-10 items-center">
-        <div class="lg:col-span-5 space-y-4">
+      <div class="grid md:grid-cols-12 gap-6 md:gap-10 items-center">
+        <div class="md:col-span-5 space-y-3 md:space-y-4">
           <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Eligibility</span>
           <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy">Who Can Apply</h2>
           <p class="text-slate-600 text-base leading-relaxed">
-            The workshop is open to individuals involved in coaching, physical education and sports instruction across all sports.
+            Open to individuals involved in coaching, physical education and sports instruction across all sports.
           </p>
-          <p class="text-slate-600 text-base leading-relaxed">
+          <p class="hidden md:block text-slate-600 text-base leading-relaxed">
             We welcome applicants from different sports and coaching disciplines who are committed to athlete development and safety.
           </p>
         </div>
 
-        <div class="lg:col-span-7">
-          <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 shadow-xs space-y-3.5">
+        <!-- Compact card (mobile) -->
+        <div class="md:hidden bg-emerald-50 border border-emerald-200 rounded-2xl p-5 flex items-center gap-4">
+          <div class="w-11 h-11 rounded-full bg-emerald-600 text-white flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg></div>
+          <div>
+            <div class="font-display font-extrabold text-lg text-brand-navy leading-tight">Any coach. Any sport.</div>
+            <div class="text-sm text-slate-600 mt-0.5">Academy, school, college or independent coaches, PE teachers and sports trainers.</div>
+          </div>
+        </div>
+
+        <!-- Full list (tablet / desktop) -->
+        <div class="hidden md:block md:col-span-7">
+          <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 space-y-3.5">
             <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-50 border border-slate-100">
-              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
-              </div>
+              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg></div>
               <span class="font-semibold text-slate-800">Academy coaches</span>
             </div>
-
             <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-50 border border-slate-100">
-              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
-              </div>
+              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg></div>
               <span class="font-semibold text-slate-800">Independent and freelance coaches</span>
             </div>
-
             <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-50 border border-slate-100">
-              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
-              </div>
+              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg></div>
               <span class="font-semibold text-slate-800">School and college coaches</span>
             </div>
-
             <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-50 border border-slate-100">
-              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
-              </div>
+              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg></div>
               <span class="font-semibold text-slate-800">Physical Education (PE) teachers</span>
             </div>
-
             <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-50 border border-slate-100">
-              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
-              </div>
+              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg></div>
               <span class="font-semibold text-slate-800">Sports instructors and trainers</span>
             </div>
           </div>
@@ -340,69 +308,41 @@
     </div>
   </section>
 
-  <!-- 6. About the Partners -->
-  <section id="partners" class="py-16 sm:py-20 bg-white border-t border-slate-200/80">
+  <!-- 6. About the Organisers -->
+  <section id="partners" class="py-12 sm:py-20 bg-slate-50 border-t border-slate-200/80">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl space-y-3 mb-12">
+      <div class="max-w-3xl space-y-3 mb-8 sm:mb-12">
         <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Collaboration</span>
-        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy">About the Partners</h2>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy">About the Organisers</h2>
       </div>
 
-      <div class="grid lg:grid-cols-2 gap-8">
-        <!-- Sporteco -->
-        <div class="rounded-2xl border border-slate-200 p-7 sm:p-8 flex flex-col justify-between bg-slate-50/60">
-          <div class="space-y-4">
-            <div class="flex items-center justify-between gap-4">
-              <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-brand-navy text-white font-display font-extrabold flex items-center justify-center">S</div>
-                <div>
-                  <h3 class="font-display font-bold text-xl text-brand-navy">Sporteco</h3>
-                  <span class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Sponsor</span>
-                </div>
-              </div>
-            </div>
+      <div class="grid md:grid-cols-2 gap-5 sm:gap-8">
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 flex flex-col justify-between">
+          <div class="space-y-2">
+            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Sponsor</span>
+            <h3 class="font-display font-bold text-xl text-brand-navy">Sporteco</h3>
             <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Sporteco is a sports technology company building one unified platform to connect everyone in sport — players, parents, coaches, academies, clubs, arenas, sponsors and federations. Through technology, digital tools and connected services, Sporteco aims to strengthen the sports ecosystem and create better opportunities for everyone involved in sport.
-            </p>
-            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              At Sporteco, we believe that developing sport means investing in the people who make it possible. Coaches play a vital role in shaping athletes, building confidence and creating safe sporting environments. We are committed to supporting coaches through opportunities for professional development, recognition and growth — because when coaches grow, sport grows.
+              A sports technology platform connecting players, parents, coaches, academies, clubs and federations. We back coaches with growth and recognition, because when coaches grow, sport grows.
             </p>
           </div>
-          <div class="pt-6 mt-6 border-t border-slate-200">
-            <a href="https://www.sporteco.in" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-navy hover:text-emerald-700 transition">
-              Learn more at www.sporteco.in
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
-            </a>
-          </div>
+          <a href="https://www.sporteco.in" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-navy hover:text-emerald-700 transition">
+            www.sporteco.in
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+          </a>
         </div>
 
-        <!-- Indian Red Cross Society -->
-        <div class="rounded-2xl border border-slate-200 p-7 sm:p-8 flex flex-col justify-between bg-slate-50/60">
-          <div class="space-y-4">
-            <div class="flex items-center justify-between gap-4">
-              <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-red-600 text-white flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7V3z"/></svg>
-                </div>
-                <div>
-                  <h3 class="font-display font-bold text-xl text-brand-navy">Indian Red Cross Society, Karnataka State Branch</h3>
-                  <span class="text-xs font-semibold uppercase tracking-wider text-red-600">Training Provider</span>
-                </div>
-              </div>
-            </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 flex flex-col justify-between">
+          <div class="space-y-2">
+            <span class="text-xs font-semibold uppercase tracking-wider text-red-600">Training Provider</span>
+            <h3 class="font-display font-bold text-xl text-brand-navy">Indian Red Cross Society, Karnataka State Branch</h3>
             <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              The Indian Red Cross Society is India's recognised National Society and a member of the International Red Cross and Red Crescent Movement. Established in Karnataka in 1921, the State Branch has a long-standing legacy of humanitarian service, working to alleviate human suffering and support communities through health initiatives, disaster response, blood donation, emergency relief and community welfare.
-            </p>
-            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Guided by the fundamental principles of the Red Cross Movement, the Karnataka State Branch is committed to protecting lives, promoting health and building safer, more resilient communities. Through its First Aid Training programmes, it equips individuals with essential knowledge and practical skills to respond to emergencies. In this workshop, it brings this expertise to sports coaches, helping them become better prepared to protect the health and safety of the athletes they train.
+              Serving Karnataka since 1921 through health, disaster relief and first aid training. It brings that expertise to coaches in this workshop.
             </p>
           </div>
-          <div class="pt-6 mt-6 border-t border-slate-200">
-            <a href="https://www.redcrosskarnataka.org" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-navy hover:text-red-600 transition">
-              Learn more at www.redcrosskarnataka.org
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
-            </a>
-          </div>
+          <a href="https://www.redcrosskarnataka.org" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-navy hover:text-red-600 transition">
+            www.redcrosskarnataka.org
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+          </a>
         </div>
       </div>
     </div>
@@ -415,7 +355,7 @@
         <span class="inline-block text-xs font-bold uppercase tracking-widest text-emerald-400 bg-white/10 px-3 py-1 rounded-full">Limited to 30 Coaches</span>
         <h2 class="font-display font-extrabold text-3xl sm:text-4xl">Apply Now</h2>
         <p class="text-slate-300 text-base sm:text-lg">
-          A total of 30 coaches will be selected for this fully sponsored workshop.
+          A total of 30 coaches will be selected for this fully sponsored, 3-day in-person workshop in Bengaluru, mid February 2027.
         </p>
       </div>
 
@@ -468,5 +408,27 @@
     </div>
   </footer>
 
-  </body>
+  
+  <script>
+    (function () {
+      var btn = document.getElementById('menuBtn');
+      var menu = document.getElementById('mobileMenu');
+      var iOpen = document.getElementById('iconOpen');
+      var iClose = document.getElementById('iconClose');
+      function setOpen(open) {
+        menu.classList.toggle('hidden', !open);
+        iOpen.classList.toggle('hidden', open);
+        iClose.classList.toggle('hidden', !open);
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      }
+      btn.addEventListener('click', function () { setOpen(menu.classList.contains('hidden')); });
+      document.querySelectorAll('.menu-link').forEach(function (a) {
+        a.addEventListener('click', function () { setOpen(false); });
+      });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+      window.addEventListener('resize', function () { if (window.innerWidth >= 1024) setOpen(false); });
+    })();
+  </script>
+</body>
 </html>
